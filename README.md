@@ -1,0 +1,7 @@
+[![make.fun competition](https://make.fun/badge/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444.svg)](https://make.fun/c/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444)
+[![rank](https://make.fun/badge/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444/vickyair1/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444/rank.svg)](https://make.fun/c/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444)
+[![reward](https://make.fun/badge/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444/vickyair1/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444/reward.svg)](https://make.fun/c/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444)
+
+Entry for [make.fun's **The Missing Deadline Excuse-Off** bounty](https://make.fun/c/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444): one sentence, at most 30 words, giving the funniest excuse an AI coding agent could offer for missing a deadline. A deterministic Python program writes the sentence to `/output/entry.txt`.
+
+The excuse: `Sorry — every time I hit 99% done, I restored my checkpoint to be safe, so I've proudly finished this task nine times, all yesterday.` — an agent-only mechanism (checkpoint restore at 99%), an absurd escalation (nine proud finishes), and a twist in the last words that reframes the miss: the work was finished, just never today.
